@@ -1,0 +1,1132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shanhet 2022-2026 | Galería de Fotos</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Cormorant+Garamond:ital,wght@0,600;1,600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --dark-bg: #111111;
+      --dark-surface: #1a1a1a;
+      --light-bg: #f8f6f2;
+      --white: #ffffff;
+      --gold: #d4af37;
+      --gold-soft: #e6cf85;
+      --text-dark: #161616;
+      --text-muted-dark: #666666;
+      --text-light: #f4f4f4;
+      --text-muted-light: #b5b5b5;
+      --border-subtle: rgba(212, 175, 55, 0.25);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--light-bg);
+      color: var(--text-dark);
+      font-family: 'Poppins', sans-serif;
+      min-height: 100vh;
+      padding-bottom: 100px;
+    }
+
+    .top-strip {
+      background-color: #0b0b0b;
+      color: var(--text-muted-light);
+      font-size: 0.72rem;
+      letter-spacing: 1px;
+      padding: 8px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .top-strip span.gold-text {
+      color: var(--gold);
+      font-weight: 500;
+    }
+
+    header.hero-header {
+      background: linear-gradient(rgba(10, 10, 10, 0.82), rgba(10, 10, 10, 0.90)),
+                  url('shanhet.jpeg') center/cover no-repeat;
+      color: var(--text-light);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .nav-bar {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 18px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    .brand-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: 'Cinzel', serif;
+      font-weight: 700;
+      font-size: 1.15rem;
+      letter-spacing: 2px;
+      color: var(--white);
+    }
+
+    .brand-logo .ring-icon {
+      width: 22px;
+      height: 22px;
+      border: 2px solid var(--gold);
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.65rem;
+      color: var(--gold);
+    }
+
+    .nav-links {
+      display: flex;
+      list-style: none;
+      gap: 22px;
+      font-size: 0.75rem;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--text-muted-light);
+    }
+
+    .nav-links a {
+      color: inherit;
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--gold);
+    }
+
+    .header-action-btn {
+      background: transparent;
+      color: var(--gold);
+      border: 1px solid var(--gold);
+      padding: 9px 18px;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: all 0.25s ease;
+    }
+
+    .header-action-btn:hover {
+      background: var(--gold);
+      color: #0b0b0b;
+    }
+
+    .hero-content {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 55px 24px 50px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+
+    .hero-eyebrow {
+      font-size: 0.75rem;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 12px;
+      font-weight: 500;
+    }
+
+    .hero-title {
+      font-family: 'Cinzel', serif;
+      font-size: clamp(2.2rem, 5.5vw, 4rem);
+      line-height: 1.08;
+      font-weight: 700;
+      color: var(--white);
+      margin-bottom: 8px;
+    }
+
+    .hero-subtitle-italic {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: clamp(1.6rem, 3.5vw, 2.6rem);
+      color: var(--gold-soft);
+      line-height: 1.15;
+      margin-bottom: 18px;
+    }
+
+    .hero-desc {
+      max-width: 520px;
+      font-size: 0.9rem;
+      color: var(--text-muted-light);
+      line-height: 1.6;
+      margin-bottom: 24px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .btn-gold-solid {
+      background: var(--gold);
+      color: #0b0b0b;
+      border: none;
+      padding: 13px 24px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: transform 0.2s, background 0.2s;
+    }
+
+    .btn-gold-solid:hover {
+      background: var(--gold-soft);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline-light {
+      background: transparent;
+      color: var(--white);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      padding: 12px 22px;
+      font-size: 0.78rem;
+      font-weight: 500;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      text-decoration: none;
+      transition: border-color 0.2s, color 0.2s;
+    }
+
+    .btn-outline-light:hover {
+      border-color: var(--gold);
+      color: var(--gold);
+    }
+
+    .hero-side-card {
+      background: rgba(17, 17, 17, 0.88);
+      border: 1px solid var(--border-subtle);
+      padding: 20px 24px;
+      min-width: 260px;
+      max-width: 320px;
+    }
+
+    .promo-badge-number {
+      font-family: 'Cinzel', serif;
+      font-size: 1.5rem;
+      color: var(--gold);
+      font-weight: 700;
+    }
+
+    .promo-badge-label {
+      font-size: 0.7rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--text-muted-light);
+      margin-bottom: 16px;
+    }
+
+    .music-player-box {
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      padding-top: 14px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .music-btn {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: var(--gold);
+      color: #0b0b0b;
+      border: none;
+      font-size: 0.9rem;
+      font-weight: bold;
+      cursor: pointer;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.2s;
+    }
+
+    .music-btn:hover {
+      transform: scale(1.06);
+    }
+
+    .music-meta {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .music-title {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--white);
+    }
+
+    .music-sub {
+      font-size: 0.72rem;
+      color: var(--gold-soft);
+    }
+
+    .moments-strip {
+      background-color: var(--dark-bg);
+      color: var(--white);
+      padding: 26px 24px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .moments-grid {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 20px;
+      text-align: center;
+    }
+
+    .moment-item {
+      padding: 8px;
+    }
+
+    .moment-icon {
+      font-size: 1.25rem;
+      color: var(--gold);
+      margin-bottom: 6px;
+      display: block;
+    }
+
+    .moment-title {
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 3px;
+      color: var(--white);
+    }
+
+    .moment-desc {
+      font-size: 0.72rem;
+      color: var(--text-muted-light);
+    }
+
+    .gallery-section {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 46px 24px 20px;
+    }
+
+    .section-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 28px;
+    }
+
+    .section-eyebrow {
+      font-size: 0.72rem;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: #9a7b1c;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .section-title {
+      font-family: 'Cinzel', serif;
+      font-size: clamp(1.6rem, 3.5vw, 2.4rem);
+      color: var(--text-dark);
+      font-weight: 700;
+    }
+
+    .live-indicator {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.78rem;
+      font-weight: 500;
+      color: var(--text-muted-dark);
+      background: var(--white);
+      padding: 8px 14px;
+      border: 1px solid rgba(0, 0, 0, 0.08);
+      border-radius: 4px;
+    }
+
+    .live-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #16a34a;
+      box-shadow: 0 0 0 4px rgba(22, 163, 74, 0.18);
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 22px;
+    }
+
+    /* Marco con estrella en la esquina */
+    .photo-card {
+      position: relative;
+      background: var(--white);
+      border: 2px solid var(--gold);
+      border-radius: 8px;
+      padding: 8px;
+      box-shadow: 0 12px 26px rgba(0, 0, 0, 0.14);
+      cursor: pointer;
+      animation: fadeInCard 0.45s ease;
+      transition: transform 0.28s ease, box-shadow 0.28s ease;
+    }
+
+    .photo-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 16px 32px rgba(0, 0, 0, 0.22);
+    }
+
+    .corner-star {
+      position: absolute;
+      top: -11px;
+      right: -11px;
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: var(--dark-bg);
+      color: var(--gold);
+      border: 2px solid var(--gold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.95rem;
+      z-index: 5;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.28);
+    }
+
+    .photo-frame-inner {
+      position: relative;
+      border-radius: 5px;
+      overflow: hidden;
+      aspect-ratio: 3 / 4;
+      background: var(--dark-surface);
+    }
+
+    .photo-frame-inner img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.45s ease;
+    }
+
+    .photo-card:hover .photo-frame-inner img {
+      transform: scale(1.04);
+    }
+
+    .photo-desc-box {
+      padding: 10px 6px 4px;
+      background: var(--white);
+      color: var(--text-dark);
+    }
+
+    .photo-tag {
+      font-size: 0.62rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #9a7b1c;
+      font-weight: 600;
+      display: block;
+      margin-bottom: 2px;
+    }
+
+    .photo-caption {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.08rem;
+      font-style: italic;
+      color: var(--text-dark);
+      line-height: 1.25;
+      display: block;
+      word-break: break-word;
+    }
+
+    @keyframes fadeInCard {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .empty-state {
+      grid-column: 1 / -1;
+      text-align: center;
+      padding: 55px 20px;
+      background: var(--white);
+      border: 1px dashed rgba(0, 0, 0, 0.18);
+      border-radius: 6px;
+    }
+
+    .fab-add {
+      position: fixed;
+      bottom: 26px;
+      right: 26px;
+      width: 62px;
+      height: 62px;
+      border-radius: 50%;
+      background: var(--gold);
+      color: #0b0b0b;
+      font-size: 34px;
+      line-height: 1;
+      border: 2px solid #0b0b0b;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 150;
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+
+    .fab-add:hover {
+      transform: scale(1.08);
+      background: var(--gold-soft);
+    }
+
+    .modal-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.82);
+      backdrop-filter: blur(4px);
+      z-index: 250;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .modal-box {
+      background: var(--dark-surface);
+      color: var(--white);
+      border: 1px solid var(--gold);
+      border-radius: 8px;
+      padding: 28px;
+      width: 100%;
+      max-width: 440px;
+      text-align: center;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+    }
+
+    .modal-box h2 {
+      font-family: 'Cinzel', serif;
+      color: var(--gold);
+      font-size: 1.45rem;
+      margin-bottom: 8px;
+    }
+
+    .modal-box p {
+      font-size: 0.82rem;
+      color: var(--text-muted-light);
+      margin-bottom: 20px;
+    }
+
+    .form-field {
+      text-align: left;
+      margin-bottom: 15px;
+    }
+
+    .form-field label {
+      display: block;
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+      color: var(--gold-soft);
+      margin-bottom: 6px;
+    }
+
+    .form-field input,
+    .form-field textarea {
+      width: 100%;
+      padding: 11px 12px;
+      border-radius: 4px;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      background: #0f0f0f;
+      color: var(--white);
+      font-family: 'Poppins', sans-serif;
+      font-size: 0.88rem;
+    }
+
+    .form-field textarea {
+      resize: vertical;
+      min-height: 72px;
+    }
+
+    .modal-actions {
+      display: flex;
+      gap: 12px;
+      margin-top: 20px;
+    }
+
+    .btn-modal-cancel {
+      flex: 1;
+      padding: 11px;
+      background: #2b2b2b;
+      color: var(--white);
+      border: none;
+      border-radius: 4px;
+      font-weight: 500;
+      cursor: pointer;
+    }
+
+    .btn-modal-submit {
+      flex: 1;
+      padding: 11px;
+      background: var(--gold);
+      color: #0b0b0b;
+      border: none;
+      border-radius: 4px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .btn-modal-submit:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+    }
+
+    #uploadStatus {
+      margin-top: 14px;
+      font-size: 0.82rem;
+      color: var(--gold-soft);
+      min-height: 20px;
+    }
+
+    /* Visor grande al hacer clic en la foto */
+    .lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.94);
+      z-index: 350;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      flex-direction: column;
+    }
+
+    .lightbox-card {
+      position: relative;
+      max-width: 92vw;
+      max-height: 92vh;
+      background: var(--dark-surface);
+      border: 2px solid var(--gold);
+      border-radius: 10px;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.75);
+    }
+
+    .lightbox-star {
+      position: absolute;
+      top: -14px;
+      right: -14px;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: var(--gold);
+      color: #0b0b0b;
+      border: 2px solid var(--dark-bg);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+      font-weight: bold;
+    }
+
+    .lightbox img {
+      max-width: 85vw;
+      max-height: 72vh;
+      object-fit: contain;
+      border-radius: 6px;
+      display: block;
+    }
+
+    .lightbox-caption {
+      margin-top: 12px;
+      text-align: center;
+      color: var(--white);
+      max-width: 700px;
+    }
+
+    .lightbox-caption strong {
+      display: block;
+      font-size: 0.7rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 4px;
+    }
+
+    .lightbox-caption span {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.35rem;
+      font-style: italic;
+      color: var(--gold-soft);
+    }
+
+    footer.site-footer {
+      margin-top: 60px;
+      background: #0b0b0b;
+      color: var(--text-muted-light);
+      padding: 28px 24px;
+      text-align: center;
+      font-size: 0.78rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    footer.site-footer strong {
+      color: var(--gold);
+      font-family: 'Cinzel', serif;
+      letter-spacing: 1.5px;
+    }
+
+    @media (max-width: 768px) {
+      .nav-links {
+        display: none;
+      }
+      .top-strip {
+        justify-content: center;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="top-strip">
+    <span>✦ PROMOCIÓN SHANHET 2022–2026</span>
+    <span class="gold-text">✦ CAPTURANDO MOMENTOS, CREANDO HISTORIAS ✦</span>
+    <span>ÁLBUM COLABORATIVO EN VIVO</span>
+  </div>
+
+  <header class="hero-header">
+    <nav class="nav-bar">
+      <div class="brand-logo">
+        <span class="ring-icon">S</span>
+        <span>SHANHET</span>
+      </div>
+
+      <ul class="nav-links">
+        <li><a href="#" class="active">Inicio</a></li>
+        <li><a href="#galeria">Galería</a></li>
+        <li><a href="#" onclick="openUploadModal(event)">Subir Fotos</a></li>
+      </ul>
+
+      <button class="header-action-btn" onclick="openUploadModal(event)">Subir Recuerdo</button>
+    </nav>
+
+    <div class="hero-content">
+      <div>
+        <div class="hero-eyebrow">Promoción 2022–2026</div>
+        <h1 class="hero-title">Shanhet 2022–2026<br>Galería de Fotos</h1>
+        <div class="hero-subtitle-italic">Capturamos Emociones. Tú las Vives.</div>
+        <p class="hero-desc">
+          Toma una foto al instante y súbela aquí para compartirla con toda la promoción. Cada recuerdo aparece en la galería en vivo.
+        </p>
+        <div class="hero-buttons">
+          <button class="btn-gold-solid" onclick="openUploadModal(event)">+ Subir Fotos Ahora</button>
+          <a href="#galeria" class="btn-outline-light">Ver Galería ▸</a>
+        </div>
+      </div>
+
+      <div class="hero-side-card">
+        <div class="promo-badge-number">2022 – 2026</div>
+        <div class="promo-badge-label">Cinco Años de Historia</div>
+
+        <div class="music-player-box">
+          <button class="music-btn" id="playPauseBtn" title="Reproducir o pausar canción">▶</button>
+          <div class="music-meta">
+            <span class="music-title" id="musicTitle">Canción de la Promoción</span>
+            <span class="music-sub" id="musicSub">Toca ▶ para escuchar</span>
+          </div>
+          <audio id="bgMusic" loop>
+            <source src="música.mp4" type="audio/mpeg">
+          </audio>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="moments-strip">
+    <div class="moments-grid">
+      <div class="moment-item">
+        <span class="moment-icon">✦</span>
+        <div class="moment-title">Amistad</div>
+        <div class="moment-desc">Recuerdos que quedan</div>
+      </div>
+      <div class="moment-item">
+        <span class="moment-icon">◈</span>
+        <div class="moment-title">Aulas & Risas</div>
+        <div class="moment-desc">Etapa 2022–2026</div>
+      </div>
+      <div class="moment-item">
+        <span class="moment-icon">❖</span>
+        <div class="moment-title">Eventos</div>
+        <div class="moment-desc">Celebraciones especiales</div>
+      </div>
+      <div class="moment-item">
+        <span class="moment-icon">✺</span>
+        <div class="moment-title">En Vivo</div>
+        <div class="moment-desc">Fotos al instante</div>
+      </div>
+    </div>
+  </section>
+
+  <main class="gallery-section" id="galeria">
+    <div class="section-header">
+      <div>
+        <div class="section-eyebrow">Nuestro Álbum</div>
+        <h2 class="section-title">Momentos Capturados</h2>
+      </div>
+      <div class="live-indicator">
+        <span class="live-dot"></span>
+        <span id="statusBar">Conectando con la galería...</span>
+      </div>
+    </div>
+
+    <div class="gallery-grid" id="gallery">
+      <div class="empty-state" id="emptyState">
+        Cargando fotos de la promoción...
+      </div>
+    </div>
+  </main>
+
+  <button class="fab-add" id="openModalBtn" title="Subir una o varias fotos">+</button>
+
+  <div class="modal-overlay" id="uploadModal">
+    <div class="modal-box">
+      <h2>Subir a Shanhet</h2>
+      <p>Escribe la contraseña, agrega una descripción y elige las fotos que quieras.</p>
+
+      <div class="form-field">
+        <label for="passInput">Contraseña</label>
+        <input type="password" id="passInput" placeholder="Ingresa la contraseña">
+      </div>
+
+      <div class="form-field">
+        <label for="descInput">Descripción del recuerdo</label>
+        <textarea id="descInput" placeholder="Ej. Último recreo juntas, fiesta de promo..."></textarea>
+      </div>
+
+      <div class="form-field">
+        <label for="fileInput">Fotos (selección múltiple)</label>
+        <input type="file" id="fileInput" accept="image/*" multiple>
+      </div>
+
+      <div id="uploadStatus"></div>
+
+      <div class="modal-actions">
+        <button class="btn-modal-cancel" id="closeModalBtn">Cancelar</button>
+        <button class="btn-modal-submit" id="submitUploadBtn">Subir Fotos</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="lightbox" id="lightbox" onclick="this.style.display='none'">
+    <div class="lightbox-card" onclick="event.stopPropagation()">
+      <span class="lightbox-star">★</span>
+      <img id="lightboxImg" src="" alt="Recuerdo ampliado">
+      <div class="lightbox-caption">
+        <strong>Shanhet 2022–2026</strong>
+        <span id="lightboxDesc"></span>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <strong>SHANHET 2022–2026</strong> • Galería de Fotos de Promoción
+  </footer>
+
+  <script>
+    const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbw_PfgBhLx96czvNhyRADFPyH-iJ1SCGsRRjTFcNc0LacuEuUjD7EYdOiY_S4G5Tk0/exec';
+    const DESC_STORAGE_KEY = 'shanhet_photo_descriptions_v1';
+
+    const bgMusic = document.getElementById('bgMusic');
+    const playPauseBtn = document.getElementById('playPauseBtn');
+    const musicSub = document.getElementById('musicSub');
+    let isPlaying = false;
+
+    function toggleMusic() {
+      if (isPlaying) {
+        bgMusic.pause();
+        playPauseBtn.textContent = '▶';
+        musicSub.textContent = 'En pausa';
+      } else {
+        bgMusic.play().then(() => {
+          playPauseBtn.textContent = '⏸';
+          musicSub.textContent = 'Reproduciendo ahora';
+        }).catch(() => {
+          musicSub.textContent = 'Toca ▶ para activar audio';
+        });
+      }
+      isPlaying = !isPlaying;
+    }
+
+    playPauseBtn.addEventListener('click', toggleMusic);
+
+    document.addEventListener('click', function firstInteraction() {
+      if (!isPlaying) {
+        bgMusic.play().then(() => {
+          isPlaying = true;
+          playPauseBtn.textContent = '⏸';
+          musicSub.textContent = 'Reproduciendo ahora';
+        }).catch(() => {});
+      }
+      document.removeEventListener('click', firstInteraction);
+    }, { once: true });
+
+    function getSavedDescriptions() {
+      try {
+        return JSON.parse(localStorage.getItem(DESC_STORAGE_KEY) || '{}');
+      } catch {
+        return {};
+      }
+    }
+
+    function saveDescription(key, text) {
+      if (!key || !text) return;
+      const map = getSavedDescriptions();
+      map[key] = text;
+      localStorage.setItem(DESC_STORAGE_KEY, JSON.stringify(map));
+    }
+
+    function resolvePhotoDescription(photo) {
+      if (photo.description && String(photo.description).trim()) {
+        return String(photo.description).trim();
+      }
+      const map = getSavedDescriptions();
+      if (photo.id && map[photo.id]) return map[photo.id];
+      if (photo.name && map[photo.name]) return map[photo.name];
+      return 'Recuerdo inolvidable de Shanhet 2022–2026';
+    }
+
+    function openLightbox(photoUrl, captionText) {
+      document.getElementById('lightboxImg').src = photoUrl;
+      document.getElementById('lightboxDesc').textContent = captionText;
+      document.getElementById('lightbox').style.display = 'flex';
+    }
+
+    const gallery = document.getElementById('gallery');
+    const statusBar = document.getElementById('statusBar');
+    const loadedIds = new Set();
+
+    async function fetchPhotos() {
+      if (!SCRIPT_URL || SCRIPT_URL.includes('PEGA_AQUI')) {
+        statusBar.textContent = 'Falta configurar SCRIPT_URL';
+        return;
+      }
+
+      try {
+        const res = await fetch(SCRIPT_URL, { cache: 'no-store' });
+        const photos = await res.json();
+
+        const emptyEl = document.getElementById('emptyState');
+        if (!Array.isArray(photos) || photos.length === 0) {
+          statusBar.textContent = '0 fotos • ¡Toca + para subir la primera!';
+          if (emptyEl) emptyEl.textContent = 'Aún no hay fotos subidas. Toca el botón + para compartir las primeras.';
+          return;
+        }
+
+        if (emptyEl) emptyEl.remove();
+        statusBar.textContent = `${photos.length} fotos • Actualizado en vivo`;
+
+        photos.slice().reverse().forEach((photo) => {
+          if (!loadedIds.has(photo.id)) {
+            loadedIds.add(photo.id);
+            const caption = resolvePhotoDescription(photo);
+
+            const card = document.createElement('div');
+            card.className = 'photo-card';
+            card.onclick = () => openLightbox(photo.url, caption);
+
+            const star = document.createElement('span');
+            star.className = 'corner-star';
+            star.textContent = '★';
+            star.title = 'Recuerdo destacado';
+
+            const frameInner = document.createElement('div');
+            frameInner.className = 'photo-frame-inner';
+
+            const img = document.createElement('img');
+            img.src = photo.url;
+            img.alt = caption;
+            img.loading = 'lazy';
+            frameInner.appendChild(img);
+
+            const descBox = document.createElement('div');
+            descBox.className = 'photo-desc-box';
+            descBox.innerHTML = `
+              <span class="photo-tag">Shanhet 2022–2026</span>
+              <span class="photo-caption">${caption}</span>
+            `;
+
+            card.appendChild(star);
+            card.appendChild(frameInner);
+            card.appendChild(descBox);
+            gallery.prepend(card);
+          }
+        });
+      } catch (err) {
+        console.error(err);
+        statusBar.textContent = 'Sincronizando álbum...';
+      }
+    }
+
+    fetchPhotos();
+    setInterval(fetchPhotos, 8000);
+
+    const uploadModal = document.getElementById('uploadModal');
+    const openModalBtn = document.getElementById('openModalBtn');
+    const closeModalBtn = document.getElementById('closeModalBtn');
+    const submitUploadBtn = document.getElementById('submitUploadBtn');
+    const passInput = document.getElementById('passInput');
+    const descInput = document.getElementById('descInput');
+    const fileInput = document.getElementById('fileInput');
+    const uploadStatus = document.getElementById('uploadStatus');
+
+    if (localStorage.getItem('shanhet_gallery_pass')) {
+      passInput.value = localStorage.getItem('shanhet_gallery_pass');
+    }
+
+    function openUploadModal(e) {
+      if (e) e.preventDefault();
+      uploadStatus.textContent = '';
+      descInput.value = '';
+      fileInput.value = '';
+      uploadModal.style.display = 'flex';
+    }
+
+    openModalBtn.addEventListener('click', () => openUploadModal());
+    closeModalBtn.addEventListener('click', () => {
+      uploadModal.style.display = 'none';
+    });
+
+    function compressImage(file) {
+      return new Promise((resolve) => {
+        const reader = new FileReader();
+        reader.readAsDataURL(file);
+        reader.onload = (event) => {
+          const img = new Image();
+          img.src = event.target.result;
+          img.onload = () => {
+            const canvas = document.createElement('canvas');
+            const MAX_SIZE = 1400;
+            let width = img.width;
+            let height = img.height;
+
+            if (width > height && width > MAX_SIZE) {
+              height *= MAX_SIZE / width;
+              width = MAX_SIZE;
+            } else if (height > MAX_SIZE) {
+              width *= MAX_SIZE / height;
+              height = MAX_SIZE;
+            }
+
+            canvas.width = width;
+            canvas.height = height;
+            const ctx = canvas.getContext('2d');
+            ctx.drawImage(img, 0, 0, width, height);
+
+            const dataUrl = canvas.toDataURL('image/jpeg', 0.8);
+            resolve({
+              base64: dataUrl.split(',')[1],
+              mimeType: 'image/jpeg',
+              fileName: `Shanhet_${Date.now()}_${file.name.replace(/\.[^/.]+$/, '')}.jpg`
+            });
+          };
+        };
+      });
+    }
+
+    submitUploadBtn.addEventListener('click', async () => {
+      const password = passInput.value.trim();
+      const description = descInput.value.trim();
+      const files = fileInput.files;
+
+      if (!password) {
+        uploadStatus.textContent = 'Ingresa la contraseña para continuar.';
+        return;
+      }
+
+      if (!files || files.length === 0) {
+        uploadStatus.textContent = 'Selecciona al menos una foto.';
+        return;
+      }
+
+      submitUploadBtn.disabled = true;
+      localStorage.setItem('shanhet_gallery_pass', password);
+
+      let uploadedCount = 0;
+
+      for (let i = 0; i < files.length; i++) {
+        uploadStatus.textContent = `Subiendo ${i + 1} de ${files.length}...`;
+        try {
+          const compressed = await compressImage(files[i]);
+          if (description) {
+            saveDescription(compressed.fileName, description);
+          }
+
+          await fetch(SCRIPT_URL, {
+            method: 'POST',
+            mode: 'no-cors',
+            headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+            body: JSON.stringify({
+              password,
+              description,
+              base64: compressed.base64,
+              mimeType: compressed.mimeType,
+              fileName: compressed.fileName
+            })
+          });
+
+          uploadedCount++;
+          await new Promise((r) => setTimeout(r, 900));
+          await fetchPhotos();
+        } catch (error) {
+          uploadStatus.textContent = 'Error de conexión al subir la foto.';
+          submitUploadBtn.disabled = false;
+          return;
+        }
+      }
+
+      uploadStatus.textContent = `¡Listo! Se enviaron ${uploadedCount} foto(s).`;
+      submitUploadBtn.disabled = false;
+
+      setTimeout(() => {
+        uploadModal.style.display = 'none';
+      }, 1000);
+    });
+  </script>
+</body>
+</html>
